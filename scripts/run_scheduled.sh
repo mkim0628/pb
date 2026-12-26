@@ -3,8 +3,8 @@
 #
 # Example crontab entries (add via `crontab -e`):
 #
-#   # Daily pre-market brief (Mon-Fri 08:00 KST)
-#   0 8 * * 1-5  cd /home/user/pb && ./scripts/run_scheduled.sh daily
+#   # Daily brief (every day 08:00 KST)
+#   0 8 * * *    cd /home/user/pb && ./scripts/run_scheduled.sh daily
 #
 #   # Weekly review (Fri 18:00 KST)
 #   0 18 * * 5   cd /home/user/pb && ./scripts/run_scheduled.sh weekly
